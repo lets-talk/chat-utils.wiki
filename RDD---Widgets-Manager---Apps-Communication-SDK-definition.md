@@ -1,0 +1,64 @@
+# Define SDK api for communications between apps
+
+## Desired methods
+
+### **Behavior** methods:
+
+| Method | Description |
+| ------ | ----------- |
+| getAppSettings   | Obtain the appSettings configuration. |
+| openApp | Open an app. |
+| removeApp | Remove an app from the window (grid/position). |
+| callChatApi    | Use Chat JS API. 
+
+### **Control** methods:
+(Possible handle by subscriptions to some sort of 
+EventBus / Stream / Dom Native Event
+
+| Method | Description |
+| ------ | ----------- |
+| appSettingsLoaded   | Callback to know when an app settings where loaded. |
+| appContentLoaded   | Callback to know when an app 
+
+## Posible Methods specification
+
+- ***getAppSettings*** Obtain the appSettings configuration.
+
+This because either I want to get a markdown payload to display or get an iframe source to show some embeded content.
+
+This function signature could be something like:
+
+```typescript
+getAppSettings(appId: string): Promise
+```
+
+- ***openApp*** Add an app
+
+This is because I want to be able to open an App that follow my flow before I close myself.
+
+This function signature could be something like:
+
+```typescript
+openApp(appId: string): Promise
+```
+
+- ***removeApp*** Remove an app from the window (grid/position)
+
+This is because I want to be able to close myself or close other apps when some actions/events ocurrs.
+
+This function signature could be something like:
+
+```typescript
+removeApp(appId: string): Promise
+```
+
+- ***callChatApi*** Use Chat JS API
+
+This is because I want to be able to use the Chat API to effectively use its public methods.
+
+This function signature could be something like:
+
+```typescript
+callChatApi(method: string, params: object[]): Promise
+```
+
