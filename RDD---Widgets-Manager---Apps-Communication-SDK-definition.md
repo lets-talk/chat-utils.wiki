@@ -11,14 +11,18 @@
 | removeApp | Remove an app from the window (grid/position). |
 | callChatApi    | Use Chat JS API. 
 
-### **Control** methods:
-(Possible handle by subscriptions to some sort of 
-EventBus / Stream / Dom Native Event
+### **Subscribe** methods:
+I want to be notified on different events of the App lifecycle:
 
 | Method | Description |
 | ------ | ----------- |
-| appSettingsLoaded   | Callback to know when an app settings where loaded. |
-| appContentLoaded   | Callback to know when an app 
+| appSettingsLoaded   | Callback to know when app settings where loaded. |
+| appContentLoaded   | Callback to know when an app
+| appClosed   | Callback to know when an app is closed
+
+
+(Possible handle by subscriptions to some sort of 
+EventBus / Stream / Dom Native Event
 
 ## Posible Methods specification
 
