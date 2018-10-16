@@ -9,7 +9,8 @@
 | getAppSettings   | Obtain the appSettings configuration. |
 | openApp | Open an app. |
 | removeApp | Remove an app from the window (grid/position). |
-| callChatApi    | Use Chat JS API. 
+| callChatApi    | Use Chat JS API.
+| isAvailable | Check if the app is available to be displayed
 
 ### **Subscribe** methods:
 I want to be notified on different events of the App lifecycle:
