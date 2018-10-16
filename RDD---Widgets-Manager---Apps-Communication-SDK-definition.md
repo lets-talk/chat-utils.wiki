@@ -7,6 +7,7 @@
 | Method | Description |
 | ------ | ----------- |
 | getAppSettings   | Obtain the appSettings configuration. |
+| setAppSettings   | Set the appSettings configuration. |
 | openApp | Open an app. |
 | removeApp | Remove an app from the window (grid/position). |
 | callChatApi    | Use Chat JS API.
