@@ -90,14 +90,17 @@ callChatApi(method: string, params: object[]): Promise
 
 2. We call setupTrigger. This is for registering  this rule (attaching a customEvent to the document)
 
-3. **Pedro suggestion (or idea)**: At this point, we should be able to return a Promise, then when this promise resolves. 
+3. **Pedro suggestion (or idea)**: At this point, we should be able to return a Promise, then when this promise resolves. --- 
 
 ### Trigger event phase:
 
 1. Application chat-widget starts, and fires the custom dom event _lt.sdk.{appName}.{eventName}_ when it determines that data is available.
 This should be done using the SDK calling the method notify(_"lt.sdk.{appName}.{eventName}"_, data)
 
-2. At some point in the future someone fires the custom dom event _openSurveyOnCustomEvent_
+2. This nofity is converted by the SDK in a call to postRobot that the launcher hanldes, and it knows what
+to do (this is fire the domEvent with the right name). 
+
+3. When this dom Event is fired the registered launcher rule will be evaluated using the defined function in the rule definition _client_values_matches_, and will get the values from the event response data. Custom event details.
 
 **Required changes for Event format**
 
