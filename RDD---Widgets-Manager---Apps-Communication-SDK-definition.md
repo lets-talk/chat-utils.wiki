@@ -94,7 +94,16 @@ callChatApi(method: string, params: object[]): Promise
 
 ### Trigger event phase:
 
-1. Application chat-widget starts, and fires the custom dom event _lt.sdk.{appName}.{eventName}_ (using the SDK this should be a call to notify(_"lt.sdk.{appName}.{eventName}"_))
+1. Application chat-widget starts, and fires the custom dom event _lt.sdk.{appName}.{eventName}_ when it determines that data is available.
+This should be done using the SDK calling the method notify(_"lt.sdk.{appName}.{eventName}"_, data)
 
 2. At some point in the future someone fires the custom dom event _openSurveyOnCustomEvent_
- 
+
+**Required changes for Event format**
+
+1. The event format should contain a way of idenfity who is telling something (i.e appName, or eventSource)
+
+**Required changes for backend**
+
+1. App name should be unique and the identifier of an app. The backend should slugify the app name.
+2. Init should return the list of available apps.
