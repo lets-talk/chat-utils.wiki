@@ -78,7 +78,7 @@ callChatApi(method: string, params: object[]): Promise
 {
   "id": 30,
   "lisp_rule": "{
-     rule: "(if (and (context_matches \"appSettings.visitor.attrs.RUT\" \"26250339-9\" \"i\") (url_matches \"saso\" \"i\")) (open) (open_nothing))", 
+     rule: "(if (and (client_values_matches \"client.RUT\" \"26250339-9\" \"i\") (url_matches \"saso\" \"i\")) (open) (open_nothing))", 
     triggers: [
       { type: "on-demand-event", name: "lt.sdk.openSurveyOnCustomEvent"}
     ]
