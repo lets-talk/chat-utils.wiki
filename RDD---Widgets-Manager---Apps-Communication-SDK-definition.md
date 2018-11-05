@@ -68,9 +68,11 @@ This function signature could be something like:
 callChatApi(method: string, params: object[]): Promise
 ```
 
-### Example of mount and App if some client_values is present
+# Example of mount and App if some client_values is present
 
-* First the init method (in the launcher) is call and it returns a list of launcher_rules
+### Register event phase:
+
+1. The init method (in the launcher) is called and it returns a list of launcher_rules:
 
 ```json
 {
@@ -80,3 +82,6 @@ callChatApi(method: string, params: object[]): Promise
   "widget_app_id": 12
 }
 ```
+
+2. We call setupTrigger. This is for registering  this rule (attaching a customEvent to the document)
+ 
