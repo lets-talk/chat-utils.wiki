@@ -68,3 +68,26 @@ This function signature could be something like:
 callChatApi(method: string, params: object[]): Promise
 ```
 
+### Example of mount and App if some client_values is present
+
+* First the init method (in the launcher) is call and it returns a list of launcher_rules
+
+`{`
+
+  `id: 30`
+  
+  `lisp_rule: {`
+
+      `rule: "(open)",`
+
+      `triggers: [`
+ 
+            `{ type: "on-demand-event", name: "lt.sdk.executeAppMethod" }`
+      
+      `]}`
+
+   `name: "Open SurveyMonkey"`
+
+  `widget_app_id: 12`
+
+`}`
