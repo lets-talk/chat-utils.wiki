@@ -77,11 +77,22 @@ callChatApi(method: string, params: object[]): Promise
 ```json
 {
   "id": 30,
-  "lisp_rule": "{rule: '(open)', triggers: [{type: 'on-demand-event', name: 'lt.sdk.executeAppMethod'}]}",
-  "name": "Open survey when lt.sdk.executeAppMethod",
+  "lisp_rule": "{
+     rule: "(if (and (context_matches \"appSettings.visitor.attrs.RUT\" \"26250339-9\" \"i\") (url_matches \"saso\" \"i\")) (open) (open_nothing))", 
+    triggers: [
+      { type: "on-demand-event", name: "lt.sdk.openSurveyOnCustomEvent"}
+    ]
+  },
+  "name": "Open survey when we got the custom key_values",
   "widget_app_id": 12
 }
 ```
 
 2. We call setupTrigger. This is for registering  this rule (attaching a customEvent to the document)
+
+### Trigger event phase:
+
+1. Application chat-widget starts, and fires the custom dom event _lt.sdk.openSurveyOnCustomEvent_ (using the SDK this should be a call to notify('eventName'))
+
+2. At some point in the future someone fires the custom dom event _openSurveyOnCustomEvent_
  
