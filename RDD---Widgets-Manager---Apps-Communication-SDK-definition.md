@@ -78,9 +78,9 @@ callChatApi(method: string, params: object[]): Promise
 {
   "id": 30,
   "lisp_rule": "{
-     "rule": "(if (and (client_values_matches \"client.RUT\" \"26250339-9\" \"i\") (url_matches \"saso\" \"i\")) (open) (open_nothing))", 
+     "rule": "(if (and (client_values_matches \"lt.chat-add.client.RUT\" \"26250339-9\" \"i\") (url_matches \"saso\" \"i\")) (open) (open_nothing))", 
      "triggers": [
-      { "type": "on-demand-event", "name": "lt.sdk.openSurveyOnCustomEvent"}
+      { "type": "on-demand-event", "name": "lt.sdk.{appName}.{eventName}"}
     ]
   },
   "name": "Open survey when we got the custom key_values",
@@ -89,6 +89,8 @@ callChatApi(method: string, params: object[]): Promise
 ```
 
 2. We call setupTrigger. This is for registering  this rule (attaching a customEvent to the document)
+
+3. **Pedro suggestion (or idea)**: At this point, we should be able to return a Promise, then when this promise resolves. 
 
 ### Trigger event phase:
 
