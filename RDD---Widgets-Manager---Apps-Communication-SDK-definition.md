@@ -94,7 +94,7 @@ callChatApi(method: string, params: object[]): Promise
 
 ### Trigger event phase:
 
-1. Application chat-widget starts, and fires the custom dom event _lt.sdk.openSurveyOnCustomEvent_ (using the SDK this should be a call to notify('eventName'))
+1. Application chat-widget starts, and fires the custom dom event _lt.sdk.{appName}.{eventName}_ (using the SDK this should be a call to notify(_"lt.sdk.{appName}.{eventName}"_))
 
 2. At some point in the future someone fires the custom dom event _openSurveyOnCustomEvent_
  
