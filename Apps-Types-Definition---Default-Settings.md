@@ -81,7 +81,7 @@ The apps will have names that are easy to use for the client.
    "payload": {
      "offset": {
        "left": 0,
-       "top": 0
+       "top": 10
      }
    }
  }
@@ -111,7 +111,7 @@ The apps will have names that are easy to use for the client.
      "floatType":"fixed",
      "offsetX": {
 	"relationType": "RL",
-	"value": 0
+	"value": 10
      },
      "offsetY": {
 	"relationType": "BB",
