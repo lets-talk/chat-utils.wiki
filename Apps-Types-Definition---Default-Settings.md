@@ -7,6 +7,7 @@ The apps will have names that are easy to use for the client.
    "width": "100%",
    "height": "86px"
  },
+ "css": "",
  "inlineCss": {
    "position": "fixed",
    "z-index": 2147483647,
@@ -33,6 +34,7 @@ The apps will have names that are easy to use for the client.
    "width": "340px",
    "height": "191px"
  },
+ "css": "",
  "inlineCss": {
    "position": "fixed",
    "z-index": 2147483647,
@@ -65,6 +67,7 @@ The apps will have names that are easy to use for the client.
    "width": "460px",
    "height": "486px"
  },
+ "css": "",
  "inlineCss": {
    "position": "fixed",
    "transform": "translate(-50%, -50%)",
@@ -94,6 +97,7 @@ The apps will have names that are easy to use for the client.
    "width": "460px",
    "height": "660px"
  },
+ "css": "",
  "inlineCss": {
    "background": "#FFFFFF",
    "box-shadow": "0 2px 8px 0 rgba(29,40,56,0.15)",
