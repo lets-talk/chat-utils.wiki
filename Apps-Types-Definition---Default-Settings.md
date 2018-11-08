@@ -13,6 +13,15 @@ The apps will have names that are easy to use for the client.
    "background": "#FFFFFF",
    "box-shadow": "0 2px 8px 0 rgba(29,40,56,0.15)",
    "border-radius": "8px"
+ },
+ "position": {
+   "type": "fixed-to-top-position",
+   "payload": {
+     "offset": {
+       "left": 0,
+       "top": 0
+     }
+   }
  }
 }
 ```
@@ -48,6 +57,15 @@ The apps will have names that are easy to use for the client.
    "background": "#FFFFFF",
    "box-shadow": "0 2px 8px 0 rgba(29,40,56,0.15)",
    "border-radius": "8px"
+ },
+ "position": {
+   "type": "fixed-to-top-center",
+   "payload": {
+     "offset": {
+       "left": 0,
+       "top": 0
+     }
+   }
  }
 }
 ```
