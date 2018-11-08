@@ -8,6 +8,8 @@ The apps will have names that are easy to use for the client.
    "height": "86px"
  },
  "inlineCss": {
+   "position": "fixed",
+   "z-index": 2147483647,
    "background": "#FFFFFF",
    "box-shadow": "0 2px 8px 0 rgba(29,40,56,0.15)",
    "border-radius": "8px"
@@ -23,6 +25,8 @@ The apps will have names that are easy to use for the client.
    "height": "191px"
  },
  "inlineCss": {
+   "position": "fixed",
+   "z-index": 2147483647,
    "background": "#FFFFFF",
    "box-shadow": "0 2px 8px 0 rgba(29,40,56,0.15)",
    "border-radius": "8px"
@@ -38,6 +42,8 @@ The apps will have names that are easy to use for the client.
    "height": "486px"
  },
  "inlineCss": {
+   "position": "fixed",
+   "z-index": 2147483647,
    "background": "#FFFFFF",
    "box-shadow": "0 2px 8px 0 rgba(29,40,56,0.15)",
    "border-radius": "8px"
@@ -49,6 +55,8 @@ The apps will have names that are easy to use for the client.
 ```javascript
 {
   "size": {
+   "position": "fixed",
+   "z-index": 2147483647,
    "width": "460px",
    "height": "660px"
  },
