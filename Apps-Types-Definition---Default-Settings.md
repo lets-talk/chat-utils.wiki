@@ -98,6 +98,21 @@ The apps will have names that are easy to use for the client.
    "background": "#FFFFFF",
    "box-shadow": "0 2px 8px 0 rgba(29,40,56,0.15)",
    "border-radius": "8px"
+ },
+ "position": {
+   "type":"relative-to-element",
+   "payload": {
+     "relativeId": "lt-messenger-iframe",
+     "floatType":"fixed",
+     "offsetX": {
+	"relationType": "RL",
+	"value": 0
+     },
+     "offsetY": {
+	"relationType": "BB",
+	"value": 0
+     }
+  }
  }
 }
 ```
