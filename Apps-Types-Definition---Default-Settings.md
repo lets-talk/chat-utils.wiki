@@ -43,6 +43,7 @@ The apps will have names that are easy to use for the client.
  },
  "inlineCss": {
    "position": "fixed",
+   "transform": "translate(-50%, -50%)",
    "z-index": 2147483647,
    "background": "#FFFFFF",
    "box-shadow": "0 2px 8px 0 rgba(29,40,56,0.15)",
